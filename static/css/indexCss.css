@@ -1,0 +1,106 @@
+@import url('https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEo3X293ekVpVG1vSHQwOW9nU3NDbFVrRDN5QXxBQ3Jtc0tuUE5VeXdON05hMGlFUVRnVmVXM2U1RHdibGduSTUwQVEydmlrUnY3RmR1cFBNbUhmUk1LbndfakxZbS1vWkNlV0ZRMGhFdDhISHIyN01vQy1NZkkyaXkwM0swTGpsaWdTQmp6N1EycWs4WEZoRl9rYw&q=https%3A%2F%2Ffonts.googleapis.com%2Fcss2%3Ffamily%3DPoppins%3Awght%40400%3B500%26display%3Dswap%27%29%3B&v=A22jIlMsEAc');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,body{
+    height: 100%;
+}
+body{
+    background-image:url('/static/images/p1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.Box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 40px;
+}
+.description{
+    width: 50%;
+    color: #f2f2f2;
+    background-color: rgba(21, 33, 44, 0.651);
+    border-radius: 30px;
+    backdrop-filter: blur(15px);
+    margin: 30px;
+}
+
+.contain{
+    width: 750px;
+    background-color: rgba(21, 33, 44, 0.351);
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    color: #fff;
+    padding: 40px 35px 55px;
+}
+
+.contain h2{
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+    color: #000;
+}
+
+.contain .input-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.input-box .form-outline{
+    position: relative;
+    width: 48%;
+    height: 80px;
+    color: #000;
+    margin: 13px 0;
+}
+
+.contain .input-box input{
+    width: 100%;
+    height: 50%;
+    background: rgba(21, 33, 44, 0.5);
+    backdrop-filter: blur(2px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 6px;
+    padding: 15px 15px 15px 40px;
+}
+
+.contain .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 575px){
+    .input-box .form-outline{
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .Box{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

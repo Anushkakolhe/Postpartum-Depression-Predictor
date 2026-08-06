@@ -1,0 +1,110 @@
+@import url('https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbEo3X293ekVpVG1vSHQwOW9nU3NDbFVrRDN5QXxBQ3Jtc0tuUE5VeXdON05hMGlFUVRnVmVXM2U1RHdibGduSTUwQVEydmlrUnY3RmR1cFBNbUhmUk1LbndfakxZbS1vWkNlV0ZRMGhFdDhISHIyN01vQy1NZkkyaXkwM0swTGpsaWdTQmp6N1EycWs4WEZoRl9rYw&q=https%3A%2F%2Ffonts.googleapis.com%2Fcss2%3Ffamily%3DPoppins%3Awght%40400%3B500%26display%3Dswap%27%29%3B&v=A22jIlMsEAc');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,body{
+    height: 100%;
+}
+body{
+    background: linear-gradient(90deg, rgba(233,76,161,1) 0%, rgba(199,74,233,1) 100%);
+}
+
+.table-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(233,76,161,1) 0%, rgba(199,74,233,1) 100%);
+    padding: 20px 0 30px 20px;
+}
+
+.table-container h3{
+    color: #f2f2f2;
+    font-weight: 600;
+}
+
+.table-container h3 span{
+    color: black;
+}
+
+table{
+    z-index: 2;
+    width: 100%;
+    background: #fafafa;
+    text-align: center;
+    border-collapse: collapse;
+    border-spacing: 0;
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+    color: black;
+    box-shadow: 0 15px 20px rgba(0, 0, 0, .3);
+    padding: 20px;
+}
+
+th, td{
+    padding: 10px 15px;
+}
+
+th{
+    overflow: hidden;
+    text-transform: uppercase;
+    background: #ba68c8;
+    color: #fafafa;
+}
+
+th:nth-child(1){
+    border-radius: 20px 0 0 20px;
+}
+
+th:nth-child(6){
+    border-radius: 0 20px 20px 0;
+}
+tr:nth-child(odd){
+    background: #eeeeee;
+}
+
+tr:hover{
+    background: #313131;
+    color: #ffffff;
+}
+
+
+#deleteRowMessage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(233,76,161,1) 0%, rgba(199,74,233,1) 100%);
+    
+  }
+
+  form{
+    display: flex;
+    padding: 5%;
+    flex-direction: column;
+    background-color: transparent;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.351);
+    border-radius: 30px;
+    backdrop-filter: blur(15px);
+  }
+
+  form label{
+    color: #f2f2f2;
+  }
+
+  form h1{
+    margin-top: -4%;
+    margin-bottom: 4%;
+    color: #f2f2f2;
+  }
+
+  #rowid, #adminPass{
+    max-width: 50%;
+    margin-bottom: 5%;
+  }
+  #delete{
+    margin-top: 4%;
+  }
